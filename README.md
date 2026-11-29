@@ -26,8 +26,8 @@ A console-based Student Management System written in C++. It stores student reco
 |---|---|
 | Devesh Saini | Module 1: Add and update student records |
 | Dhanraj Mehra | Module 2: Search and display student details |
-| Dhruv | Module 3: Enter marks and calculate grades |
-| Dherendre | Module 4: Generate student result reports |
+| Dhirendra pratap singh| Module 3: Enter marks and calculate grades |
+| Dhruv khadunkar | Module 4: Generate student result reports |
 
 ## Technologies Used
 
